@@ -1,0 +1,55 @@
+﻿{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 30456
+  },
+  "radio": {
+    "bitrate": "128k",
+    "sampleRate": 44100,
+    "channels": 2
+  },
+  "music": {
+    "folder": "media/music",
+    "tracks": ["1.mp3", "2.mp3", "3.mp3", "4.mp3"]
+  },
+  "scheduled": {
+    "folder": "media/scheduled",
+    "items": [
+      {
+        "id": "news1530",
+        "time": "20:00",
+        "file": "1.mp3",
+        "mode": "after-current-track"
+      },
+      {
+        "id": "news1530",
+        "time": "20:10",
+        "file": "1.mp3",
+        "mode": "after-current-track"
+      },
+      {
+        "id": "news1530",
+        "time": "20:20",
+        "file": "1.mp3",
+        "mode": "after-current-track"
+      },
+      {
+        "id": "news1530",
+        "time": "20:30",
+        "file": "1.mp3",
+        "mode": "after-current-track"
+      },
+      {
+        "id": "news1530",
+        "time": "20:40",
+        "file": "1.mp3",
+        "mode": "after-current-track"
+      }
+    ]
+  },
+  "logging": {
+    "playbackEvents": false,
+    "listenerEvents": false,
+    "schedulerEvents": true
+  }
+}
